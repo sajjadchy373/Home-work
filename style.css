@@ -1,0 +1,780 @@
+body{margin: 0 0;
+border: none;
+padding: 0 0;
+box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;}
+.header2{
+    position:fixed;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    height: 233px;
+    background-color: taliceblue;
+    z-index: 1;
+}
+.header2 .first{
+    width: 100%;
+    position: relative;
+    height: 33px;
+ padding-top: 14px;
+    background-color: rgb(206, 229, 253);
+}
+.first a{
+    color:rgb(155, 153, 153) ;
+    text-decoration: none;
+    margin-right:10px;
+}
+.icon1{
+    margin-left: 200px;
+}
+.first .no1{
+    margin-left: 750px;
+    color: rgb(71, 145, 250);
+}
+.first .no2{
+    margin-left: 50px;
+    color: rgb(71, 145, 250);
+}
+.icon1:hover{
+    color:  rgb(67, 144, 253);
+}
+.icon2:hover{
+    color: rgb(67, 144, 253) ;
+}
+/* Header Start*/
+
+.header2 .header{
+    width: 100%;
+ height: 100px;
+ position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+}
+.header .logo {
+    margin-left: 30px;
+}
+.header .navbar{
+    list-style: none;
+    display: flex;
+    justify-items: center;
+    margin-left: 50px;
+}
+.navbar ul{
+     list-style: none;
+    
+}
+.navbar ul li{
+margin-left:5px;
+width: 88px;
+height: 50px;
+line-height: 50px;
+float: left;
+background-color:white;
+text-align: center;
+font-size: 13px;
+font-weight: 700;
+text-transform: uppercase;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: rgb(162, 161, 161);
+    text-align: center;
+}
+.navbar ul ul{
+    display: none;
+}
+.navbar li ul li{
+    width: 200px;
+    margin-left: 0;
+}
+.checkbtn{
+    display: none;
+    font-size: 30px;
+    color: rgba(0,0,0,0.9);
+    float: right;
+    line-height: 80px;
+    margin-right:-170px;
+}
+#check{
+    display:none;
+}
+ul li:hover a{
+    color: black;
+}
+.navbar ul li:hover>ul{
+    display: block;
+}
+button{
+    width: 230px;
+    height: 50px;
+    margin-left:90px ;
+  border-radius: 5px;
+  background-color:rgb(67, 144, 253) ;
+  color: white;
+  border:1px solid rgb(67, 144, 253);
+    font-size: 20px;
+    cursor: pointer;
+}
+.header button:hover{
+background-color: white;
+color:rgb(67, 144, 253) ;
+}
+/*section1 Partr start*/
+.section1{
+    width: 100%;
+    height: 780px;
+  
+}
+.section1 img{
+   margin-top: 133px;
+    width: 100%;
+    height: 650px; 
+
+ } 
+ .box{
+     width: 87%;
+    height: 650px; 
+  margin-top: -600px;
+  padding-left: 13%;
+ }
+ .box h1{
+    font-size: 75px;
+    margin-bottom: 10px;
+ }
+ .box h2{
+  font-size: 60px;
+  font-weight: 100;
+  margin:0  0;
+  letter-spacing: 5px;
+ }
+ .box p{
+    font-size: 20px;
+    color: rgb(162, 162, 162);
+    width: 500px;
+ }
+ .box input{
+    width: 230px;
+    height: 60px;
+    
+  border-radius: 5px;
+  background-color:rgb(67, 144, 253) ;
+  color: white;
+  border:1px solid rgb(67, 144, 253);
+    font-size: 20px;
+    cursor: pointer;
+ }
+ .box input:hover{
+background-color: white;
+color:rgb(67, 144, 253) ;
+}
+/*section1 Partr End*/
+
+/*section2 Partr start*/
+.section2{
+    width: 100%;
+    height: 300px;
+    justify-content: center;
+    display: flex;
+}
+.section2 .box1{
+    width: 19%;
+    color: white;
+    height: 200px;
+    padding: 50px 50px;
+    background-color: rgb(129, 181, 255);
+    justify-content: center;
+    padding-left: 250px;
+}
+
+
+.section2 .box2{
+    width: 28%;
+    height: 200px;
+    padding: 50px 50px;
+     color: white;
+    background-color: rgb(95, 160, 252);
+    justify-content: center;
+    padding-left: 30px;
+}
+
+.section2 .box3{
+    width: 36%;
+    height: 200px;
+    padding: 50px 50px;
+     color: white;
+    background-color: rgb(129, 181, 255);
+    justify-content: center;
+    padding-left: 30px;
+}
+.section2 i{
+    font-size: 60px;
+
+}
+.section2 h2{
+    font-size: 25px;
+}
+.section2 p{
+    font-size: 17px;
+    width: 300px;
+}
+.box1 input{
+     width: 180px;
+    height: 40px;
+    font-size: 16px;  
+  border-radius: 5px;
+  background-color:rgb(129, 181, 255) ;
+  color: white;
+  border:1px solid white;
+    cursor: pointer;
+}
+.box1 input:hover{
+background-color: white;
+color:rgb(67, 144, 253) ;
+}
+
+.box2 input{
+     width: 180px;
+    height: 40px;
+    font-size: 16px;  
+  border-radius: 5px;
+  background-color:rgb(95, 160, 252) ;
+  color: white;
+  border:1px solid white;
+    cursor: pointer;
+}
+.box2 input:hover{
+background-color: white;
+color:rgb(95, 160, 252) ;
+}
+
+.box3 input{
+     width: 180px;
+    height: 40px;
+    font-size: 16px;  
+  border-radius: 5px;
+  background-color:rgb(129, 181, 255) ;
+  color: white;
+  border:1px solid white;
+    cursor: pointer;
+}
+.box3 input:hover{
+background-color: white;
+color:rgb(67, 144, 253) ;
+}
+
+
+/*section2 Partr End*/
+
+
+/*Docmed section Partr start*/
+
+.Docmedsection{
+    width: 100%;
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    background-color: white;
+}
+.Docmedsection .imgsection{
+width: 50%;
+padding-top: 150px;
+margin-left: 200px;
+justify-content: center;
+height: 600px;
+}
+.imgsection img{
+    width: 300px;
+    height: auto;
+}
+.imgsection #a2 img{
+    margin-left: 200px;
+    margin-top: -280px;
+    z-index: 2;
+
+}
+
+
+.Docmedsection .textsection{
+width: 50%;
+padding-top: 120px;
+justify-content: center;
+height: 600px;
+}
+.textsection h4{
+font-weight: 600;
+color: rgb(51, 51, 51);
+}
+.Docmedsection .textsection hr{
+    width: 50px;
+   margin-left: 0px;
+   height: px;
+   color: rgb(49, 113, 249);
+}
+.textsection h1{
+    font-size: 35px;
+    font-weight: 500;
+    width: 300px;
+}
+.textsection p{
+    font-weight: 2;
+    width: 400px;
+    line-height: 25px;
+    color: rgb(163, 163, 163);
+    margin-bottom: 40px;
+}
+.textsection h5{
+    font-size: 17px;
+    font-weight: 100;
+    margin-bottom: 0;
+    margin-top: 10px;
+
+}
+.textsection h5 i{
+     color: rgb(49, 113, 249);
+}
+
+.textsection input{
+     width: 120px;
+    height: 40px;
+    margin-top: 40px;
+    font-size: 16px;  
+  border-radius: 5px;
+  background-color:white ;
+  color: rgb(95, 160, 252);
+  border:1px solid rgb(95, 160, 252);
+    cursor: pointer;
+}
+.textsection input:hover{
+background-color: rgb(95, 160, 252);
+color:white ;
+}
+
+/*Docmed section Partr End*/
+
+/*servicessection Partr start*/
+
+.servicessection{
+    width: 100%;
+    height: 1100px;
+    background-color:rgb(242, 242, 242) ;
+    text-align: center;
+    justify-content: center;
+    padding-top: 100px;
+}
+.servicessection h1{
+    font-size: 40px;
+    font-weight: 200;
+    margin-bottom: 0;
+}
+.servicessection hr{
+    width: 50px;
+    
+}
+.servicessection .p1{
+     font-weight: 100;
+    color: rgb(150, 150, 150);
+}
+    .servicessection .all{
+        width: 80%;
+        height: 900px;
+        margin-left: 10%;
+        float: left;
+          text-align: center;
+    justify-content: center;
+    }
+    .all .oneservic{
+        width: 340px;
+           float: left;
+        height: 400px;
+        display: inline-block;
+        margin-top: 30px;
+        margin-left: 30px;
+        background-color: white;
+          text-align: left;
+    justify-content: center;
+    }
+    .oneservic img{
+        width:100%;
+        height: auto;
+        display: block;
+        cursor: pointer;
+    }
+    .oneservic h2{
+        margin-left: 30px;
+    }
+    .oneservic p{
+        margin-left: 30px;
+font-weight: 100;
+    color: rgb(150, 150, 150);
+    }
+    .oneservic a{
+        margin-left: 30px;
+text-decoration: none;
+color: #5db2ff;
+    }
+.all .oneservic img{
+     transform: scale(1);
+     transition: 0.3s ease-in-out;
+    }
+    figure{
+        overflow: hidden;
+     width:100%;
+        height: auto;
+        margin: 0px 0px;
+    }
+     .oneservic:hover img{
+        transform: scale(1.5);
+    }
+
+
+
+
+/*servicessection Partr End*/
+
+
+/*sliders Partr start*/
+
+.slider{
+    width: 100%;
+    height: 500px;
+    background-image: url(emg/3.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.9;
+    text-align: center;
+    justify-content: center;
+background-color: black;
+}
+.slider i{
+    font-size: 80px;
+    
+}
+.slider p{
+    font-size: 20px;
+ 
+}
+.slider hr{
+    width: 90px;
+}
+.angle{
+   
+     margin-top: -150px;
+}
+.slider input{
+    width: 50px;
+    height: 50px;
+    font-size: 30px;
+    background-color:transparent ;
+  color: rgb(0, 0, 0);
+  border:1px solid rgb(0, 0, 0);
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.slider .sli2{
+
+    margin-left: 700px;
+}
+.slider input:hover{
+background-color: rgb(95, 160, 252);
+color:white ;
+  border:1px solid rgb(95, 160, 252);
+}
+
+
+/*sliders Partr End*/
+
+
+
+
+
+
+/*Tab Partr start*/
+
+.tabs{ 
+    width: 100%;
+    height: 600px;
+    margin-top: 0px;
+}
+.tabs .poin{
+    width: 100%;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+     background-color: aliceblue;
+    border: 1px solid aliceblue;
+}
+
+.tabname{ 
+    color: black;
+    width: 250px;
+        font-family: poppins;
+        height: 102px;
+        text-align: center;
+        background: aliceblue;
+        padding: 40px 10px;
+        box-sizing: border-box;
+        cursor: pointer;
+        font-size: 22px;
+        transition: 0.25s;
+}
+.poin input:checked + label .tabname{
+    background-color: white
+}
+.poin input{
+    display:none;
+}
+.poin input:checked + label .docum{
+    opacity: 1;
+    z-index: 1;
+}
+.docum{
+    width: 80%;
+    height: 350px;
+    margin-left: 10%;
+    text-align: left;
+    display: flex;
+
+ position: absolute;
+        top: 3750px;
+        left: 0;
+        background: white;
+        color: black;
+        font-family: poppins;
+        padding: 15px;
+        box-sizing: border-box;
+        border-radius: 5px;
+        opacity: 0;
+        z-index: 0;
+        transition: 0.5s;
+    
+}
+
+   
+.docum .writ{
+    width: 50%;
+    height: 400px;
+    margin-left: 0px;
+}
+.docum .hosi{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #5db2ff;
+    border: 0;
+    outline: 0;
+    color: white;
+    text-align: center;
+    justify-content: center;
+    font-size: 40px;
+    margin-top: 70px;
+}
+.hosi i{
+    margin-top: 20px;
+}
+.docum h3{
+    font-size: 20px;
+}
+.docum p{
+    font-weight: 100;
+    line-height: 25px;
+    letter-spacing: 1px;
+    color: rgb(163, 163, 163);
+    margin-bottom: 40px;
+}
+.docum .photo{
+     width: 50%;
+    height: 400px;
+   margin-left: 0px
+}
+.tabs hr{
+    margin-top:550px;
+    width: 77%;
+    margin-left: 150px;
+    opacity: 0.3;
+}
+
+
+/*Tab Partr End*/
+
+
+
+
+
+/*doctors Partr start*/
+
+.doctors{
+    width: 80%;
+    height: 550px;
+    justify-content: center;
+    margin-left: 10%;
+}
+.doctors h2{
+    font-size: 40px;
+    margin-top: 120px;
+    margin-left: 30px;
+}
+.doctors .doctor{
+    width: 270px;
+    height: 340px;
+    text-align: center;
+    justify-content: center;
+    float: left;
+    margin-left: 30px;
+    background-color: aliceblue;
+}
+.doctor h3{
+    font-size: 21px;
+}
+.doctor p{
+  color: rgb(173, 172, 172);
+  margin-top: -15px;
+  font-size:14px ;
+  font-weight: 100;
+}
+.doctor img{
+    width: 100%;
+    height: auto;
+}
+
+/*doctors Partr End*/
+
+/*twosection Partr start*/
+
+.twosection{
+    width: 100%;
+    height: 200px;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+
+}
+.twosection .no1{
+width: 50%;
+height: 200px;
+
+    justify-content: center;
+background-color: rgb(49, 159, 249);
+color: white;
+}
+
+
+.no1 img{
+    width: 100%;
+    height: auto;
+    opacity: 0.2;
+}
+.no1 .ttext{
+    width: 100%;
+height: 200px;
+ margin-top: -120px;
+ margin-left: -150px;
+ 
+}
+
+.ttext p{
+color: white;
+ margin-left: -65px;
+}
+.no1 .bz{
+    
+    margin-top: -170px;
+ 
+}
+.bz input{   
+     width: 180px;
+    height: 40px;
+    font-size: 16px;  
+  border-radius: 25px;
+  background-color:transparent ;
+  color: white;
+  border:1px solid white;
+    cursor: pointer;
+  margin-left: 500px;
+  margin-top: -800px;
+}
+.bz input:hover{
+background-color: white;
+color:rgb(67, 144, 253) ;
+}
+
+
+/*twosection Partr End*/
+
+/*Footer Partr start*/
+
+.Footer{
+    width: 100%;
+    height: 500px;
+    background-color: rgb(44, 43, 43);
+    color: white;
+    margin-bottom: -50px;
+    
+} 
+.Footer .side1,.side2{
+ float: left;
+  margin-top: 50px;
+   margin-left: 50px; 
+}
+.Footer p{
+ font-size: 20px;
+    color: rgb(162, 162, 162);
+  font-weight: 300;
+}
+.Footer .side1 p{
+    width: 400px;
+}
+.Footer .side1{
+     margin-left: 100px; 
+}
+.icon a{
+    text-decoration: none;
+color: rgb(222, 221, 221);
+
+}
+.icon i{
+    margin-top: 15px;
+}
+.side1 .icon{
+    width: 50px;
+    height: 50px;
+    float: left;
+   text-align: center;
+    margin-left: 30px;
+    font-size: 20px;
+    
+    border-radius: 5px;
+    background-color:rgb(162, 162, 162) ;
+}
+.icon:hover a{
+    color: white;
+}
+
+.last{
+    width: 100%;
+    height: 70px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    justify-content: center;
+    padding-top: 10px;
+}
+span{
+    color: rgb(49, 113, 249);
+}
+
+/*Footer Partr End*/
+
+
+
+@media(max-width:768px){
+    .icon1 {
+    margin-left: 100px;
+}
+.first .no1 {
+    margin-left: 250px;
+}
+}
